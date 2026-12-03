@@ -134,10 +134,10 @@ export default function Footer() {
     {
       title: 'CTFs',
       links: [
-        { label: 'Upcoming CTFs', href: '#ctfs' },
-        { label: 'Past events', href: '#ctfs' },
-        { label: 'Resources', href: '#ctfs' },
-        { label: 'Join community', href: '#ctfs' },
+        { label: 'Upcoming CTFs', href: '/ctfs' },
+        { label: 'Past events', href: '/ctfs' },
+        { label: 'Resources', href: '/ctfs' },
+        { label: 'Join community', href: '/ctfs' },
       ],
     },
   ]

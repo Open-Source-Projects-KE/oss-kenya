@@ -6,7 +6,7 @@ const NAV_LINKS = [
   { href: '/projects', label: 'Projects' },
   { href: '/programs', label: 'Get paid' },
   { href: '/sponsors', label: 'Sponsors' },
-  { href: '#ctfs', label: 'CTFs' },
+  { href: '/ctfs', label: 'CTFs' },
   { href: '#contribute', label: 'Add yours' },
 ]
 

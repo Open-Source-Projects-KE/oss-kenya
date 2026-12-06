@@ -7,6 +7,7 @@ import ProjectsList from './components/ProjectsList.jsx'
 import ProjectsPage from './components/ProjectsPage.jsx'
 import ProgramsPage from './components/ProgramsPage.jsx'
 import SponsorsPage from './components/SponsorsPage.jsx'
+import CTFsPage from './components/CTFsPage.jsx'
 import SuggestProject from './components/SuggestProject.jsx'
 
 export default function App() {
@@ -54,6 +55,18 @@ export default function App() {
         <Header />
         <main className="wrap">
           <SponsorsPage sponsors={sponsors} />
+        </main>
+        <Footer />
+      </div>
+    )
+  }
+
+  if (window.location.pathname === '/ctfs' || window.location.pathname === '/ctfs/') {
+    return (
+      <div className="page-wrapper">
+        <Header />
+        <main className="wrap">
+          <CTFsPage />
         </main>
         <Footer />
       </div>

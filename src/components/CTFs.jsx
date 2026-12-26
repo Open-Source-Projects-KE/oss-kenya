@@ -13,7 +13,7 @@ const SEED_CTFS = [
     url: "https://mobilesasa.com/security"
   },
   {
-    name: "Meta BUg Bounty",
+    name: "Meta Bug Bounty",
     org: "Meta",
     type: "Ongoing",
     description: "Meta's ongoing bug bounty program for reporting valid security vulnerabilities across their products and family technogies.",

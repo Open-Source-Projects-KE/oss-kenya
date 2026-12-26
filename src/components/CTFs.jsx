@@ -13,6 +13,14 @@ const SEED_CTFS = [
     url: "https://mobilesasa.com/security"
   },
   {
+    name: "Meta BUg Bounty",
+    org: "Meta",
+    type: "Ongoing",
+    description: "Meta's ongoing bug bounty program for reporting valid security vulnerabilities across their products and family technogies.",
+    scope: "Whatsapp, Workplace, Meta Quest, Ray-Ban Stories, Muse, Meta Ai and open source",
+    url: "https://bugbounty.meta.com"
+  },
+  {
     name: "Kenya Cyber Security Challenge",
     org: "Communications Authority of Kenya",
     type: "CTF",
